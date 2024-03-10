@@ -1,4 +1,9 @@
-## Prompts
+## Automating the JSON format
+
+Microsoft Copilot does an OK-ish job of automating. As with all LLMs, it hallucinates. At first glance the hallucination looks correct. 
+
+Examples where it got things totally wrong:
+* https://www.vpnmentor.com/news/report-coronalab-breach/
 
 ```
 Extract information from this url: https://www.vpnmentor.com/news/report-coronalab-breach/
