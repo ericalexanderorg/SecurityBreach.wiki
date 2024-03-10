@@ -1,3 +1,10 @@
+## Automating the summary
+SUMRY is becoming less and less accurate. It appears the world is working harder to prevent scraping (as a result of the rise of LLMs), so SUMRY is having a harder time scraping. Microsoft Copilot does a really good job with the following prompt
+
+```
+provide a concise summary of the following url in a single paragraph:
+```
+
 ## Automating the JSON format
 
 Microsoft Copilot does an OK-ish job of automating. As with all LLMs, it hallucinates. At first glance the hallucination looks correct. 
