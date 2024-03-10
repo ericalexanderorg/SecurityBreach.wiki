@@ -1,0 +1,21 @@
+## Prompts
+
+```
+{
+    "entity": "Ivanti Connect Secure and Ivanti Policy Secure",
+    "links": [
+        "https://www.cisa.gov/news-events/directives/ed-24-01-mitigate-ivanti-connect-secure-and-ivanti-policy-secure-vulnerabilities"
+    ],
+    "month": 1,
+    "summary": "Mitigate vulnerabilities in Ivanti Connect Secure and Ivanti Policy Secure solutions.",
+    "tags": {
+        "actor": "Criminal",
+        "cost-usd": 0,
+        "impacted-user-count": 0,
+        "initial-access": "Injection",
+        "motive": "Money:Cryptocurrency"
+    },
+    "year": 2024
+}
+
+```
