@@ -1,9 +1,10 @@
 ## Prompts
 
 ```
-Extract information from this url: https://www.cisa.gov/news-events/directives/ed-24-01-mitigate-ivanti-connect-secure-and-ivanti-policy-secure-vulnerabilities
+Extract information from this url: https://www.bleepingcomputer.com/news/security/cloudflare-hacked-using-auth-tokens-stolen-in-okta-attack/
 
-Your response will be correctly formated json
+Use the json below as a template. Enclose the entire JSON structure in triple backticks (```) to create a code block. This ensures that the formatting is preserved.
+Indent the JSON keys and values consistently
 
 month, year, cost-usd, impacted-user-count are integers. entity, link items, summary, actor, and motive are strings.
 
