@@ -1,7 +1,7 @@
 ## Prompts
 
 ```
-Extract information from this url: https://www.bleepingcomputer.com/news/security/cloudflare-hacked-using-auth-tokens-stolen-in-okta-attack/
+Extract information from this url: https://www.vpnmentor.com/news/report-coronalab-breach/
 
 Use the json below as a template. Enclose the entire JSON structure in triple backticks (```) to create a code block. This ensures that the formatting is preserved.
 Indent the JSON keys and values consistently
@@ -12,7 +12,7 @@ limit the description to 140 charactors or less
 
 set the first link in links to the full url provided above
 
-conver the cost to us dollars, if it is not already
+convert the cost to us dollars, if it is not already
 
 actor is a choice of the following list:
 
@@ -78,6 +78,7 @@ initial access is a choice of the following list
     "year": ?
 }
 
+provide an explanation of the choices you made
 
 
 ```
