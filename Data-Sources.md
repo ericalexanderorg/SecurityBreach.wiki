@@ -6,6 +6,7 @@
 * https://www.classaction.org/data-breach-lawsuits#data-breach-list
 * https://www.spiceworks.com/it-security/cyber-risk-management/
 * https://www.board-cybersecurity.com/incidents/tracker/
+* https://databreaches.net/
 
 ## Data Source Searches
 
